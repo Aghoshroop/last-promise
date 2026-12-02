@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="duskSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10131D" />
+      <stop offset="55%" stop-color="#1C202E" />
+      <stop offset="100%" stop-color="#27212A" />
+    </linearGradient>
+    <radialGradient id="horizonAmber" cx="52%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#B59A70" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#873D47" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#10131D" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="riverSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151924" />
+      <stop offset="100%" stop-color="#090B11" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#duskSky)" />
+  <rect width="1600" height="900" fill="url(#horizonAmber)" />
+
+  <!-- Distant Ridges -->
+  <path d="M0 520 L250 380 L480 460 L760 320 L1020 445 L1310 350 L1600 455 L1600 900 L0 900 Z" fill="#131723" />
+  <path d="M0 610 L340 500 L640 570 L980 465 L1290 550 L1600 490 L1600 900 L0 900 Z" fill="#0E111B" />
+
+  <!-- River Basin -->
+  <rect x="0" y="650" width="1600" height="250" fill="url(#riverSheen)" />
+  <path d="M320 715 H1280" stroke="#B59A70" stroke-opacity="0.18" stroke-width="1.5" />
+  <path d="M470 748 H1140" stroke="#EAE0CD" stroke-opacity="0.11" stroke-width="1" />
+
+  <!-- Arched Timber Bridge -->
+  <path d="M290 660 Q800 545 1310 660" stroke="#090B11" stroke-width="18" fill="none" />
+  <path d="M300 632 Q800 520 1300 632" stroke="#B59A70" stroke-opacity="0.32" stroke-width="2" fill="none" />
+  <g stroke="#090B11" stroke-width="7">
+    <line x1="460" y1="622" x2="460" y2="690" />
+    <line x1="630" y1="598" x2="630" y2="690" />
+    <line x1="800" y1="590" x2="800" y2="690" />
+    <line x1="970" y1="598" x2="970" y2="690" />
+    <line x1="1140" y1="622" x2="1140" y2="690" />
+  </g>
+
+  <!-- Two Distant Figures on the Bridge Crest (Centered Focal Subject) -->
+  <g fill="#0A0C12">
+    <path d="M775 588 L779 545 L786 545 L791 588 Z" />
+    <circle cx="782.5" cy="537" r="5" />
+    <path d="M812 588 L816 548 L823 548 L827 588 Z" />
+    <circle cx="819.5" cy="540" r="4.8" />
+  </g>
+
+  <!-- Subtle Drifting Petals -->
+  <g fill="#AD777A" fill-opacity="0.52">
+    <ellipse cx="645" cy="490" rx="7" ry="3.2" transform="rotate(-18 645 490)" />
+    <ellipse cx="940" cy="465" rx="6" ry="2.8" transform="rotate(25 940 465)" />
+    <ellipse cx="860" cy="525" rx="5.5" ry="2.6" transform="rotate(-32 860 525)" />
+    <ellipse cx="725" cy="445" rx="6" ry="3" transform="rotate(14 725 445)" />
+  </g>
+
+  <!-- Editorial Hairline Border -->
+  <rect x="28" y="28" width="1544" height="844" stroke="#B59A70" stroke-opacity="0.22" stroke-width="1" />
+</svg>

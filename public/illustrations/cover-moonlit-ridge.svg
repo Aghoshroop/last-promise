@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B0D14" />
+      <stop offset="52%" stop-color="#151926" />
+      <stop offset="100%" stop-color="#1E202C" />
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="30%" r="36%">
+      <stop offset="0%" stop-color="#EAE0CD" stop-opacity="0.34" />
+      <stop offset="45%" stop-color="#B59A70" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#10131D" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EAE0CD" stop-opacity="0" />
+      <stop offset="50%" stop-color="#EAE0CD" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#EAE0CD" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="1200" fill="url(#sky)" />
+  <rect width="900" height="1200" fill="url(#moonGlow)" />
+
+  <!-- Subtle Hairline Frame -->
+  <rect x="34" y="34" width="832" height="1132" stroke="#B59A70" stroke-opacity="0.28" stroke-width="1" />
+  <rect x="46" y="46" width="808" height="1108" stroke="#B59A70" stroke-opacity="0.12" stroke-width="1" />
+
+  <!-- Pale Moon -->
+  <circle cx="450" cy="340" r="96" fill="#EAE0CD" fill-opacity="0.88" />
+  <circle cx="468" cy="328" r="90" fill="#141824" fill-opacity="0.16" />
+
+  <!-- Distant Mountain Ridges -->
+  <path d="M0 780 L170 620 L310 695 L485 545 L645 660 L790 580 L900 665 L900 1200 L0 1200 Z" fill="#131722" />
+  <path d="M0 860 L215 745 L395 815 L560 700 L740 795 L900 725 L900 1200 L0 1200 Z" fill="#0E111A" />
+  <path d="M0 950 L260 885 L460 935 L680 865 L900 925 L900 1200 L0 1200 Z" fill="#090B11" />
+
+  <!-- Mountain Mist Band -->
+  <rect x="0" y="720" width="900" height="80" fill="url(#mist)" />
+  <rect x="0" y="845" width="900" height="65" fill="url(#mist)" />
+
+  <!-- Silhouette Pine Bough -->
+  <path d="M70 500 C180 475 265 495 340 535" stroke="#090B11" stroke-width="9" stroke-linecap="round" />
+  <path d="M130 486 C175 450 220 442 260 458" stroke="#090B11" stroke-width="5" stroke-linecap="round" />
+  <ellipse cx="220" cy="452" rx="46" ry="14" fill="#090B11" />
+  <ellipse cx="290" cy="488" rx="58" ry="16" fill="#090B11" />
+  <ellipse cx="145" cy="472" rx="52" ry="15" fill="#090B11" />
+
+  <!-- Drifting Blossom Petals -->
+  <g fill="#AD777A" fill-opacity="0.58">
+    <ellipse cx="620" cy="420" rx="7" ry="3.5" transform="rotate(-24 620 420)" />
+    <ellipse cx="555" cy="475" rx="5.5" ry="2.8" transform="rotate(18 555 475)" />
+    <ellipse cx="675" cy="515" rx="6" ry="3" transform="rotate(-40 675 515)" />
+    <ellipse cx="320" cy="605" rx="5" ry="2.6" transform="rotate(32 320 605)" />
+    <ellipse cx="485" cy="645" rx="6.5" ry="3.2" transform="rotate(-15 485 645)" />
+  </g>
+
+  <!-- Crimson Hanko Seal Mark -->
+  <g transform="translate(736, 995)">
+    <rect width="58" height="58" rx="4" fill="#873D47" fill-opacity="0.86" stroke="#B59A70" stroke-opacity="0.45" stroke-width="1" />
+    <path d="M18 16 H40 M29 16 V42 M18 29 H40 M20 42 H38" stroke="#EAE0CD" stroke-opacity="0.9" stroke-width="2" stroke-linecap="round" />
+  </g>
+</svg>

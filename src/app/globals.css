@@ -1,26 +1,221 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Core Palette — Ancient Japanese-inspired Historical Literary Fantasy */
+  --ink: #10131d;
+  --ink-soft: #191d29;
+  --ink-deep: #0a0c13;
+  --ink-elevated: #202534;
+
+  --parchment: #eae0cd;
+  --parchment-soft: #dfd2ba;
+  --parchment-ink: #221d18;
+  --parchment-muted: #5a4f43;
+
+  --ivory: #f5eee3;
+  --ivory-soft: #e6ddd0;
+  --muted-text: #a9a39a;
+
+  --crimson: #873d47;
+  --crimson-bright: #a64d59;
+  --rose: #ad777a;
+  --antique-gold: #b59a70;
+  --gold-dim: rgba(181, 154, 112, 0.28);
+  --gold-hairline: rgba(181, 154, 112, 0.2);
+
+  /* Semantic Tokens */
+  --background: var(--ink);
+  --foreground: var(--ivory);
+  --surface: var(--ink-soft);
+  --border-subtle: rgba(245, 238, 227, 0.11);
+
+  /* Reading Measure & Rhythm */
+  --reading-measure: 64ch;
+  --reading-size-mobile: 1.125rem; /* 18px */
+  --reading-size-desktop: 1.1875rem; /* 19px */
+  --reading-leading: 1.8;
+
+  /* Safe-area fallbacks */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
 }
 
 @theme inline {
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-deep: var(--ink-deep);
+  --color-ink-elevated: var(--ink-elevated);
+
+  --color-parchment: var(--parchment);
+  --color-parchment-soft: var(--parchment-soft);
+  --color-parchment-ink: var(--parchment-ink);
+  --color-parchment-muted: var(--parchment-muted);
+
+  --color-ivory: var(--ivory);
+  --color-ivory-soft: var(--ivory-soft);
+  --color-muted-text: var(--muted-text);
+
+  --color-crimson: var(--crimson);
+  --color-crimson-bright: var(--crimson-bright);
+  --color-rose: var(--rose);
+  --color-antique-gold: var(--antique-gold);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  --font-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-prose: var(--font-newsreader), Georgia, "Times New Roman", serif;
+  --font-ui: var(--font-jakarta), system-ui, -apple-system, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    font-size: 16px;
+    background-color: var(--ink);
+    color: var(--ivory);
+    overflow-x: clip;
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--ink);
+    color: var(--ivory);
+    font-family: var(--font-prose);
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Accessible visible focus rings across keyboard navigation */
+  :focus-visible {
+    outline: 2px solid var(--antique-gold);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  ::selection {
+    background-color: rgba(135, 61, 71, 0.55);
+    color: var(--ivory);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Literary Editorial Utilities */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-prose {
+  font-family: var(--font-prose);
+}
+
+.font-ui {
+  font-family: var(--font-ui);
+}
+
+/* Long-form prose rhythm */
+.prose-literary {
+  font-family: var(--font-prose);
+  font-size: var(--reading-size-mobile);
+  line-height: var(--reading-leading);
+  color: var(--ivory);
+  font-feature-settings: "kern" 1, "liga" 1, "onum" 1;
+  overflow-wrap: break-word;
+  hyphens: manual;
+}
+
+@media (min-width: 768px) {
+  .prose-literary {
+    font-size: var(--reading-size-desktop);
+    line-height: 1.82;
+  }
+}
+
+.prose-literary[data-text-scale="large"] {
+  font-size: 1.25rem; /* 20px */
+  line-height: 1.84;
+}
+
+@media (min-width: 768px) {
+  .prose-literary[data-text-scale="large"] {
+    font-size: 1.3125rem; /* 21px */
+  }
+}
+
+.prose-literary[data-line-rhythm="airy"] {
+  line-height: 1.9;
+}
+
+/* Refined Drop Cap — safe down to 320px */
+.prose-drop-cap::first-letter {
+  font-family: var(--font-display);
+  font-weight: 500;
+  float: left;
+  font-size: 3.35rem;
+  line-height: 0.84;
+  padding-top: 0.28rem;
+  padding-right: 0.65rem;
+  padding-bottom: 0.1rem;
+  color: var(--antique-gold);
+}
+
+@media (max-width: 359px) {
+  .prose-drop-cap::first-letter {
+    font-size: 2.85rem;
+    padding-right: 0.5rem;
+  }
+}
+
+/* Subtle ink atmosphere background — lightweight CSS gradients only */
+.ink-atmosphere {
+  background-image:
+    radial-gradient(
+      ellipse 80% 50% at 50% 0%,
+      rgba(135, 61, 71, 0.09) 0%,
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 65% 45% at 85% 25%,
+      rgba(181, 154, 112, 0.05) 0%,
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 90% 60% at 50% 100%,
+      rgba(10, 12, 19, 0.85) 0%,
+      transparent 75%
+    );
+}
+
+/* Parchment Folio Surface for archival fragments & scroll notes */
+.parchment-folio {
+  background-color: var(--parchment);
+  color: var(--parchment-ink);
+  background-image: radial-gradient(
+    ellipse 95% 85% at 50% 50%,
+    rgba(255, 252, 245, 0.45) 0%,
+    rgba(223, 210, 186, 0.55) 100%
+  );
+  box-shadow:
+    0 18px 40px -22px rgba(6, 8, 13, 0.75),
+    inset 0 0 0 1px rgba(135, 61, 71, 0.16);
+}
+
+/* Safe area padding helpers */
+.pb-safe-bottom {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe-top {
+  padding-top: max(0px, env(safe-area-inset-top));
 }
