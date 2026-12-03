@@ -73,6 +73,42 @@ export const AUDIO_TRACKS: AudioTrackMeta[] = [
       "Original instrumental synthesis composed for The Last Promise of Two Warriors",
     license: "Original Project Asset (All Rights Reserved to Author)",
   },
+  {
+    id: "hours-stole-from-time",
+    title: "The Hours We Stole from Time",
+    subtitle: "Act II · Chapter VII",
+    moodDescription:
+      "Warm plucked strings, light flute, gentle rhythmic movement, and subtle hopeful atmosphere",
+    src: "/audio/novel/hours-stole-from-time.mp3",
+    durationLabel: "0:32 loop",
+    sourceAttribution:
+      "Original instrumental synthesis composed for The Last Promise of Two Warriors",
+    license: "Original Project Asset (All Rights Reserved to Author)",
+  },
+  {
+    id: "first-truth-neither-could-hide",
+    title: "The First Truth Neither Could Hide",
+    subtitle: "Act II · Chapter VIII",
+    moodDescription:
+      "Intimate, warm, quietly emotional plucked strings, soft felt-piano texture, and restrained flute",
+    src: "/audio/novel/first-truth-neither-could-hide.mp3",
+    durationLabel: "0:36 loop",
+    sourceAttribution:
+      "Original instrumental synthesis composed for The Last Promise of Two Warriors",
+    license: "Original Project Asset (All Rights Reserved to Author)",
+  },
+  {
+    id: "world-without-witnesses",
+    title: "A World Without Witnesses",
+    subtitle: "Act III · Chapter IX",
+    moodDescription:
+      "Peaceful, reflective acoustic plucked strings, gentle flute, and soft riverside breeze",
+    src: "/audio/novel/world-without-witnesses.mp3",
+    durationLabel: "0:35 loop",
+    sourceAttribution:
+      "Original instrumental synthesis composed for The Last Promise of Two Warriors",
+    license: "Original Project Asset (All Rights Reserved to Author)",
+  },
 ];
 
 export const AMBIENT_WIND_TRACK: AudioTrackMeta = {

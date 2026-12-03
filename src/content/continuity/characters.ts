@@ -49,14 +49,15 @@ export const CHARACTER_RELATIONSHIPS: CharacterRelationship[] = [
         approvedDirection:
           "Friendship, letters, secret meetings, growing affection, and the private world they create.",
         continuityNotes:
-          "Chapter VI (draft): Winter letters between Elarion and House Ashara using seven lanterns (challenge), cedar leaf (thought of the other), and crossed-out sentences. Kael's wooden box holds Seren's map, letters, a cedar leaf, and seven lantern drawings. Seren confides her clash with her father's court-strategist plans; Kael shares his doubts with his unnamed childhood companion and affirms her right to be understood. Seren prepares to travel north with the next delegation to Elarion.",
+          "Chapter VI (draft): Winter letters between Elarion and House Ashara using seven lanterns (challenge), cedar leaf (thought of the other), and crossed-out sentences. Kael's wooden box holds Seren's map, letters, a cedar leaf, and seven lantern drawings. Seren confides her clash with her father's court-strategist plans; Kael shares his doubts with his unnamed childhood companion and affirms her right to be understood. Chapter VII (draft): Seren arrives in the north with the House Ashara delegation; they reunite at the eastern gate, play an improved War of Seven Lanterns match in the cedar pavilion, wander the training grounds and outer market sharing a sweet, and sit comfortably beneath the cedar until the evening bell. Chapter VIII (draft): Seren articulates her ambition to lead her own company rather than remain at court, and Kael sincerely supports her. During a late-afternoon walk, Seren admits she wrote simply so Kael would be the one who knew, and Kael admits checking the post for her letters and noticing the space she leaves; beneath the cedar, Seren gently takes Kael's hand for the first time.",
       },
       {
         actSlug: "act-iii",
         actTitle: "When the Gods Turned Against Us",
         approvedDirection:
           "Conflict, mistakes, misunderstandings, betrayal, separation, and the events that change everything.",
-        continuityNotes: "Awaiting Act III manuscript.",
+        continuityNotes:
+          "Chapter IX (draft): Seren initiates an unhurried afternoon away from fortress expectations at a secluded riverside clearing she knew from an earlier trip. They share bread and dried fruit, skip stones, pause on the old wooden bridge ('Just Seren' / 'Kael'), rest beneath a leaning tree holding hands, and speak of wanting to be people before positions before returning to their separate training duties.",
       },
       {
         actSlug: "act-iv",

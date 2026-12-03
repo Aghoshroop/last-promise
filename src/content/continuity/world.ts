@@ -23,6 +23,15 @@ export const LOCATIONS_AND_KINGDOMS: LocationOrKingdom[] = [
     status: "approved-anchor",
   },
   {
+    id: "riverside-clearing",
+    workingLabel: "Secluded Riverside Clearing (Beyond Northern Grounds)",
+    category: "landmark",
+    fictionalGeographyNote:
+      "Quiet riverside clearing reached via a narrow cedar-and-pine path beyond the northern training grounds (within half a day's return walk before evening). Features smooth river stones, clear shallow water suited for stone-skipping, a broad flat stone, a weathered wooden footbridge farther downstream, and a grassy bank beneath a leaning tree. Known to Seren from an earlier delegation journey.",
+    actAppearances: ["act-iii"],
+    status: "approved-anchor",
+  },
+  {
     id: "distant-coastal-kingdom",
     workingLabel: "Distant Coastal Kingdom (Fictional Name Awaiting Approval)",
     category: "coastal-kingdom",

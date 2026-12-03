@@ -25,7 +25,8 @@ export const HISTORICAL_TIMELINE: TimelineEra[] = [
     eraLabel: "The Little Kingdom They Built",
     approvedScope:
       "Friendship, letters, secret meetings, growing affection, and the private world they create.",
-    timeframeSpan: "Winter correspondence & Seren's impending return north (Ch VI draft).",
+    timeframeSpan:
+      "Winter correspondence (Ch VI draft), Seren's arrival in Elarion (Ch VII draft), and their mutual unspoken truth beneath the cedar (Ch VIII draft).",
     status: "approved-anchor",
   },
   {
@@ -35,7 +36,8 @@ export const HISTORICAL_TIMELINE: TimelineEra[] = [
     eraLabel: "Rupture & Separation",
     approvedScope:
       "Conflict, mistakes, misunderstandings, betrayal, separation, and the events that change everything.",
-    timeframeSpan: "Awaiting approved chronology.",
+    timeframeSpan:
+      "Opens with a quiet afternoon without witnesses at the riverside clearing (Ch IX draft).",
     status: "approved-anchor",
   },
   {

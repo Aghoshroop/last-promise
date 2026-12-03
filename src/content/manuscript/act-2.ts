@@ -443,13 +443,1003 @@ export const ACT_2_CHAPTERS: ChapterData[] = [
     actSlug: "act-ii",
     number: 7,
     romanNumeral: "VII",
-    title: "Chapter VII — Awaiting Manuscript",
-    subtitle: "Act II · Subsequent Chapter Slot",
-    manuscriptStatus: "awaiting-manuscript",
-    introduction:
-      "Reserved subsequent chapter within Act II (The Little Kingdom They Built). Awaiting approved manuscript.",
-    sections: [],
-    closingLine: "End of Act II Manuscript Slots — Awaiting Approved Manuscript.",
+    title: "The Hours We Stole from Time",
+    subtitle: "Book II · Act II — The Little Kingdom They Built",
+    readingMinutes: 5,
+    manuscriptStatus: "draft",
+    mood: "northern",
+    audioTrackId: "hours-stole-from-time",
+    locationAndTime: "Northern Fortress Courtyard & Cedar Pavilion · Morning to Dusk",
+    openingIllustration: ILLUSTRATIONS.ch7Reunion,
+    sections: [
+      {
+        type: "prose",
+        id: "ch7-opening-gate",
+        dropCap: true,
+        mood: "northern",
+        paragraphs: [
+          "The southern delegation arrived on a clear morning when the first spring thaw had begun to soften the frost along the courtyard stones.",
+          "Kael had known the date for several days. He had also known, with absolute certainty, that he would not wait at the eastern gate.",
+          "He was simply passing by it. Along the sunlit wall. At the exact hour the delegation was expected.",
+          "His companion, carrying two wooden practice staves under one arm, noticed at once.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-companion-tease",
+        mood: "northern",
+        exchanges: [
+          { line: "Interesting." },
+          { speaker: "Kael", line: "What?" },
+          {
+            line: "Nothing. I was just admiring how coincidental your morning has become.",
+          },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch7-delegation-enters",
+        mood: "northern",
+        paragraphs: [
+          "Kael ignored him and kept his eyes on the archway.",
+          "The heavy timber doors swung inward. Horses, pack mules, attendants, travelling guards in travel-stained cloaks and several elders of House Ashara moved steadily through the courtyard in a clatter of hooves and harnesses.",
+          "Then Kael saw her.",
+          "Seren swung down from her bay mare with an easy, practised motion, pulled off her leather riding gloves and looked around the unfamiliar stone walls.",
+          "For a moment, across the noise of grooms and shouted orders, their eyes met.",
+          "She smiled. Not the sharp, triumphant smile she used when winning an argument. Something quieter, as though the sight of him standing stubbornly beside the wall had settled something she had been carrying all the way from the south.",
+          "Kael crossed the courtyard.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-reunion-dialogue",
+        mood: "northern",
+        exchanges: [
+          { speaker: "Kael", line: "You took your time." },
+          { speaker: "Seren", line: "I travelled across two provinces." },
+          { speaker: "Kael", line: "Still." },
+          { speaker: "Seren", line: "Did you miss me?" },
+          { speaker: "Kael", line: "No." },
+          { speaker: "Seren", line: "Then I suppose I can return south." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch7-seren-turns",
+        mood: "northern",
+        paragraphs: ["She turned slightly, tucking her gloves into her belt."],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-reunion-closing-line",
+        mood: "northern",
+        exchanges: [{ speaker: "Kael", line: "You're not going anywhere." }],
+      },
+      {
+        type: "prose",
+        id: "ch7-reunion-laughter",
+        mood: "northern",
+        paragraphs: [
+          "Seren laughed—the same bright, unapologetic sound that had once startled half the northern training yard—and suddenly the months between them seemed considerably shorter.",
+        ],
+      },
+      {
+        type: "scene-transition",
+        id: "ch7-scene-ii-board",
+        title: "The Board Remembers",
+        mood: "pavilion",
+        asset: ILLUSTRATIONS.ch7SevenLanternsAgain,
+      },
+      {
+        type: "prose",
+        id: "ch7-pavilion-return",
+        mood: "pavilion",
+        paragraphs: [
+          "They found their way to the cedar pavilion that afternoon, away from the formality of welcoming halls and elders.",
+          "The wooden board was still there on the low table, its corners warmed by slanted mountain light. The seven lanterns were arranged along each edge exactly as Kael had left them.",
+          "Seren knelt onto the straw mat and inspected the carved pieces with her fingertips.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-board-dialogue-1",
+        mood: "pavilion",
+        exchanges: [
+          { speaker: "Seren", line: "You kept it." },
+          { speaker: "Kael", line: "It belongs to the pavilion." },
+          { speaker: "Seren", line: "Of course." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch7-map-question-beat",
+        mood: "pavilion",
+        paragraphs: ["She looked up at him, one eyebrow raised."],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-board-dialogue-2",
+        mood: "pavilion",
+        exchanges: [
+          { speaker: "Seren", line: "You kept my map, too?" },
+          { speaker: "Kael", line: "Possibly." },
+          { speaker: "Seren", line: "Possibly?" },
+          { speaker: "Kael", line: "It was useful." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch7-seren-smiled",
+        mood: "pavilion",
+        paragraphs: ["Seren smiled, pleased enough not to press further."],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-board-dialogue-3",
+        mood: "pavilion",
+        exchanges: [
+          { speaker: "Seren", line: "I knew you liked it." },
+          { speaker: "Kael", line: "Don't become unbearable." },
+          { speaker: "Seren", line: "Too late." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch7-game-start",
+        mood: "pavilion",
+        paragraphs: [
+          "They began their game. Seren moved her forward flank first without consulting the board for more than two seconds. Kael immediately frowned.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-game-dialogue",
+        mood: "pavilion",
+        exchanges: [
+          { speaker: "Kael", line: "That's a terrible move." },
+          { speaker: "Seren", line: "You haven't even thought about it." },
+          { speaker: "Kael", line: "I don't need to." },
+          { speaker: "Seren", line: "Then you won't mind losing." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch7-game-trap",
+        mood: "pavilion",
+        paragraphs: [
+          "The game continued through shifting shadows under the cedar eaves. Mid-match, she deliberately sacrificed a carved rider in a move that seemed entirely foolish. Kael countered cleanly—and noticed three turns too late that the gap she had left open led straight behind his seventh lantern.",
+          "He stared at the board, resting his chin against one hand. Seren leaned back onto her palms.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-game-concession",
+        mood: "pavilion",
+        exchanges: [
+          { speaker: "Seren", line: "Still think my strategy is terrible?" },
+          {
+            speaker: "Kael",
+            direction: "sighing",
+            line: "Unfortunately, you've improved.",
+          },
+          { speaker: "Seren", line: "Say it properly." },
+          { speaker: "Kael", line: "No." },
+          { speaker: "Seren", line: "Kael." },
+          { speaker: "Kael", line: "You're a better opponent than before." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch7-seren-accepts",
+        mood: "pavilion",
+        paragraphs: ["Seren tilted her head, weighing the concession."],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-game-end-line",
+        mood: "pavilion",
+        exchanges: [{ speaker: "Seren", line: "I'll accept it." }],
+      },
+      {
+        type: "scene-break",
+        id: "ch7-break-market",
+        motif: "petal",
+        label: "An afternoon without a plan",
+      },
+      {
+        type: "prose",
+        id: "ch7-wandering-prose",
+        mood: "southern",
+        paragraphs: [
+          "They left the pavilion after packing the pieces away. Neither had decided where to go.",
+          "They wandered along the edge of the outer training grounds, argued vigorously about the overly salted broth being served at the delegation's quarters, and drifted down toward a small timber-roofed market outside the lower fortress gate.",
+          "At a corner stall smelling of roasted grain and honey, Seren bought a warm folded sweet wrapped in dried leaf. Kael watched her take the first bite.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-sweet-dialogue",
+        mood: "southern",
+        exchanges: [
+          { speaker: "Seren", line: "What?" },
+          { speaker: "Kael", line: "Nothing." },
+          { speaker: "Seren", line: "You're staring." },
+          {
+            speaker: "Kael",
+            line: "I'm wondering how someone can be so particular about tea and still eat that.",
+          },
+          { speaker: "Seren", line: "It's perfectly good." },
+          { speaker: "Kael", line: "It looks dangerous." },
+          { speaker: "Seren", line: "Would you like some?" },
+          { speaker: "Kael", line: "No." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch7-sweet-bite",
+        mood: "southern",
+        paragraphs: [
+          "She held it out toward him anyway until refusing became more trouble than agreeing. Kael broke off a corner and took a small bite. Seren waited with expectant amusement.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-sweet-verdict",
+        mood: "southern",
+        exchanges: [{ speaker: "Seren", line: "Well?" }],
+      },
+      {
+        type: "prose",
+        id: "ch7-kael-looked-away",
+        mood: "southern",
+        paragraphs: ["He looked away toward the stalls."],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-sweet-acceptable",
+        mood: "southern",
+        exchanges: [{ speaker: "Kael", line: "It's acceptable." }],
+      },
+      {
+        type: "prose",
+        id: "ch7-walking-prose",
+        mood: "southern",
+        paragraphs: [
+          "She laughed under her breath.",
+          "They continued walking up the cobbled incline. They talked about winter training drills, small absurdities inside their respective households, the mud along the southern roads and whether northern clouds ever moved properly. Nothing particularly important. And somehow, neither wanted the conversation to end.",
+        ],
+      },
+      {
+        type: "scene-transition",
+        id: "ch7-scene-iv-cedar",
+        title: "The Things That Changed",
+        mood: "margin",
+        asset: ILLUSTRATIONS.ch7AfternoonTogether,
+      },
+      {
+        type: "prose",
+        id: "ch7-afternoon-softens",
+        mood: "margin",
+        paragraphs: [
+          "Later, they returned to sit on the wooden edge of the pavilion beneath the cedar, a handful of stray game pieces resting between them on the planks. The late-afternoon light had begun to soften into pale gold.",
+          "Seren looked back toward the quiet table.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-quiet-dialogue-1",
+        mood: "margin",
+        exchanges: [
+          { speaker: "Seren", line: "Do you know what I found strange?" },
+          { speaker: "Kael", line: "What?" },
+          {
+            speaker: "Seren",
+            line: "After writing to someone for so long, you begin to imagine how everything will feel when you finally see them again.",
+          },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch7-kael-listened",
+        mood: "margin",
+        paragraphs: ["Kael listened without interrupting."],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-quiet-dialogue-2",
+        mood: "margin",
+        exchanges: [
+          {
+            speaker: "Seren",
+            line: "And then they arrive, and you realise you don't actually need to imagine it.",
+          },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch7-cedar-leaf-beat",
+        mood: "margin",
+        paragraphs: [
+          "She reached down and picked up a dry fallen cedar leaf from the boards.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-quiet-dialogue-3",
+        mood: "margin",
+        exchanges: [{ speaker: "Seren", line: "I missed this place." }],
+      },
+      {
+        type: "prose",
+        id: "ch7-kael-looks-pavilion",
+        mood: "margin",
+        paragraphs: ["Kael looked towards the empty pavilion table."],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-quiet-dialogue-4",
+        mood: "margin",
+        exchanges: [
+          { speaker: "Kael", line: "So did I." },
+          { speaker: "Seren", line: "The place?" },
+          { speaker: "Kael", line: "No." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch7-familiar-quiet",
+        mood: "margin",
+        paragraphs: [
+          "She smiled softly, turning the cedar leaf between her fingers. Neither said anything for a while. For two people who had spent months filling pages across two provinces, the quiet did not feel uncomfortable. It felt familiar.",
+        ],
+      },
+      {
+        type: "scene-break",
+        id: "ch7-break-evening-bell",
+        motif: "seal",
+        label: "Just a little longer",
+      },
+      {
+        type: "prose",
+        id: "ch7-evening-bell",
+        mood: "cedar",
+        paragraphs: [
+          "The deep evening bell eventually sounded from the upper watchtower of the fortress. Seren stood and brushed stray cedar needles from her cloak.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-evening-goodbye",
+        mood: "cedar",
+        exchanges: [{ speaker: "Seren", line: "I should return." }],
+      },
+      {
+        type: "prose",
+        id: "ch7-she-turns-back",
+        mood: "cedar",
+        paragraphs: [
+          "Kael nodded. He did not ask her to stay.",
+          "She took a few steps down the path before turning back.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch7-tomorrow-dialogue",
+        mood: "cedar",
+        exchanges: [
+          { speaker: "Seren", line: "Tomorrow?" },
+          { speaker: "Kael", line: "Tomorrow." },
+          { speaker: "Seren", line: "Don't be late." },
+          { speaker: "Kael", line: "I was here before you arrived today." },
+          { speaker: "Seren", line: "Exactly. Don't make a habit of it." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch7-closing-ordinary-afternoon",
+        mood: "cedar",
+        paragraphs: [
+          "She walked away, laughing softly into the dusk air. Kael remained beneath the cedar until the edge of her cloak disappeared beyond the courtyard wall.",
+          "The afternoon had been ordinary. There had been no grand celebration, no battlefield victory, no extraordinary promise. Only a game, a shared sweet, several unnecessary arguments and a conversation that had lasted longer than either intended.",
+          "Yet when Kael returned to the fortress stone steps, he found himself already thinking about tomorrow.",
+        ],
+      },
+    ],
+    closingReflection: [
+      "Once, he had measured his days by training schedules and the progress of his sword.",
+      "Now, somewhere between one afternoon and the next, he had begun measuring them by the possibility of seeing her again.",
+      "And that frightened him a little. Not because it was unpleasant.",
+    ],
+    closingLine: "Because he had begun to care how much it mattered.",
+    isFinalInAct: false,
+  },
+  {
+    slug: "chapter-8",
+    actSlug: "act-ii",
+    number: 8,
+    romanNumeral: "VIII",
+    title: "The First Truth Neither Could Hide",
+    subtitle: "Book II · Act II — The Little Kingdom They Built",
+    readingMinutes: 6,
+    manuscriptStatus: "draft",
+    mood: "pavilion",
+    audioTrackId: "first-truth-neither-could-hide",
+    locationAndTime: "The Cedar Pavilion & Stone Path · Morning to Dusk",
+    openingIllustration: ILLUSTRATIONS.ch8CedarConversation,
+    sections: [
+      {
+        type: "prose",
+        id: "ch8-morning-argument",
+        dropCap: true,
+        mood: "pavilion",
+        paragraphs: [
+          "The morning began with an argument.",
+          "It was, by now, almost a tradition.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-lantern-argument",
+        mood: "pavilion",
+        exchanges: [
+          { speaker: "Seren", line: "You moved my lantern." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-board-glance",
+        mood: "pavilion",
+        paragraphs: ["Kael looked at the wooden board between them."],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-lantern-argument-2",
+        mood: "pavilion",
+        exchanges: [
+          { speaker: "Kael", line: "I moved nothing." },
+          { speaker: "Seren", line: "You moved the eastern lantern." },
+          { speaker: "Kael", line: "It was in the way." },
+          { speaker: "Seren", line: "It was exactly where I put it." },
+          {
+            speaker: "Kael",
+            line: "Then perhaps you put it in the wrong place.",
+          },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-seren-laughs-morning",
+        mood: "pavilion",
+        paragraphs: ["Seren stared at him for a moment before laughing."],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-lantern-argument-3",
+        mood: "pavilion",
+        exchanges: [
+          {
+            speaker: "Seren",
+            line: "You have become remarkably difficult since I last saw you.",
+          },
+          { speaker: "Kael", line: "I was difficult before." },
+          {
+            speaker: "Seren",
+            line: "Yes. But now you have confidence to accompany it.",
+          },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-pavilion-quiet",
+        mood: "pavilion",
+        paragraphs: [
+          "The cedar pavilion was quiet except for their voices and the occasional rustle of leaves overhead. The seven-lantern board lay between them, its little wooden armies arranged for another battle neither seemed particularly interested in finishing.",
+          "Seren leaned forward and studied the board.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-ambition-setup",
+        mood: "pavilion",
+        exchanges: [
+          {
+            speaker: "Seren",
+            line: "You know, I have been thinking about something.",
+          },
+          { speaker: "Kael", line: "That sounds dangerous." },
+          { speaker: "Seren", line: "It usually is." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-moves-before-ambition",
+        mood: "pavilion",
+        paragraphs: [
+          "She moved one of her pieces. Kael followed with his own.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-ambition-declaration",
+        mood: "pavilion",
+        exchanges: [
+          { speaker: "Seren", line: "I want to lead my own company one day." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-kael-hand-pauses",
+        mood: "pavilion",
+        paragraphs: ["His hand paused above the board."],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-ambition-elaboration",
+        mood: "pavilion",
+        exchanges: [
+          {
+            speaker: "Seren",
+            line: "Not advise someone else's decisions. Not sit behind a commander and explain what he should have noticed. I want to make the decisions myself. I want the people under my command to know that I will stand beside them, not simply send them where I am unwilling to go.",
+          },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-kael-considers",
+        mood: "pavilion",
+        paragraphs: ["Kael considered her words."],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-ambition-response",
+        mood: "pavilion",
+        exchanges: [
+          { speaker: "Kael", line: "That sounds like you." },
+          { speaker: "Seren", line: "Is that approval?" },
+          { speaker: "Kael", line: "It is an observation." },
+          { speaker: "Seren", line: "You are terrible at compliments." },
+          { speaker: "Kael", line: "I have never claimed otherwise." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-seren-serious-smile",
+        mood: "pavilion",
+        paragraphs: [
+          "She smiled, but there was something serious beneath it.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-father-expectations",
+        mood: "pavilion",
+        exchanges: [
+          {
+            speaker: "Seren",
+            line: "My father thinks I should remain at court. He says I could influence more people from there.",
+          },
+          { speaker: "Kael", line: "And what do you think?" },
+          {
+            speaker: "Seren",
+            line: "I think I have spent enough of my life being told where I would be most useful.",
+          },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-board-silence",
+        mood: "pavilion",
+        paragraphs: [
+          "Kael looked at the board again.",
+          "For a while, neither spoke.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-hope-you-get-it",
+        mood: "pavilion",
+        exchanges: [
+          { speaker: "Kael", line: "I hope you get it." },
+          { speaker: "Seren", line: "You do?" },
+          { speaker: "Kael", line: "Why wouldn't I?" },
+          {
+            speaker: "Seren",
+            line: "Most people would tell me it is difficult. That the world does not make room for women who refuse to stay where they are placed.",
+          },
+          {
+            speaker: "Kael",
+            line: "Most people aren't very good at understanding what you want.",
+          },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-simple-certainty",
+        mood: "pavilion",
+        paragraphs: [
+          "She looked at him.",
+          "He had said it without ceremony. No grand declaration, no attempt to impress her. Just a simple certainty.",
+          "And somehow, that made it matter more.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-you-have-changed",
+        mood: "pavilion",
+        exchanges: [
+          { speaker: "Seren", direction: "quietly", line: "You have changed." },
+          { speaker: "Kael", line: "Have I?" },
+          {
+            speaker: "Seren",
+            line: "You used to answer everything with a sword.",
+          },
+          { speaker: "Kael", line: "I still can." },
+          { speaker: "Seren", line: "Unfortunately, I know." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-game-end-to-walk",
+        mood: "pavilion",
+        paragraphs: [
+          "He smiled.",
+          "They returned to the game. Seren won, though Kael insisted that the final move had been a questionable interpretation of the rules.",
+          "She left him arguing with an empty board while she walked towards the old stone steps beyond the pavilion.",
+          "He followed.",
+        ],
+      },
+      {
+        type: "scene-transition",
+        id: "ch8-transition-walk",
+        title: "Along the Stone Path",
+        mood: "margin",
+        asset: ILLUSTRATIONS.ch8AfternoonWalk,
+      },
+      {
+        type: "prose",
+        id: "ch8-walk-opening",
+        mood: "margin",
+        paragraphs: [
+          "The afternoon had grown gentle. Sunlight rested across the training grounds, and the distant sound of practice swords reached them in uneven bursts. They walked without choosing a destination.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-another-life-dialogue",
+        mood: "margin",
+        exchanges: [
+          {
+            speaker: "Seren",
+            line: "Do you ever wonder what you would be doing if you had never become a warrior?",
+          },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-kael-takes-time",
+        mood: "margin",
+        paragraphs: ["Kael took his time answering."],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-another-life-2",
+        mood: "margin",
+        exchanges: [
+          { speaker: "Kael", line: "I never really imagined another life." },
+          { speaker: "Seren", line: "That isn't an answer." },
+          { speaker: "Kael", line: "It is the only one I have." },
+          { speaker: "Seren", line: "Then imagine one." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-glance-mountains",
+        mood: "margin",
+        paragraphs: ["He glanced at her."],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-another-life-3",
+        mood: "margin",
+        exchanges: [
+          { speaker: "Kael", line: "You ask difficult questions." },
+          { speaker: "Seren", line: "I have been told." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-looked-towards-mountains",
+        mood: "margin",
+        paragraphs: ["He looked towards the mountains."],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-build-a-house",
+        mood: "margin",
+        exchanges: [
+          {
+            speaker: "Kael",
+            line: "Perhaps I would have built something. A house, maybe. Somewhere quiet.",
+          },
+          { speaker: "Seren", line: "You? Building a house?" },
+          {
+            speaker: "Kael",
+            line: "I can hold a sword. I can probably hold a hammer.",
+          },
+          { speaker: "Seren", line: "I would pay to see that." },
+          { speaker: "Kael", line: "I would charge you for watching." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-laughter-fades",
+        mood: "margin",
+        paragraphs: [
+          "She laughed.",
+          "Then the laughter faded naturally, leaving something quieter between them.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-seren-confession",
+        mood: "cedar",
+        exchanges: [
+          { speaker: "Seren", line: "Kael?" },
+          { speaker: "Kael", line: "Yes?" },
+          {
+            speaker: "Seren",
+            line: "When I was in the south, I kept thinking about what I would tell you when I returned.",
+          },
+          {
+            speaker: "Seren",
+            line: "Not important things. Sometimes it was something ridiculous. A meal I hated. A horse that refused to move. Something my father said that made me want to throw a cup across the room.",
+          },
+          { speaker: "Kael", line: "That would have been an expensive letter." },
+          { speaker: "Seren", line: "I considered it." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-did-not-look-away",
+        mood: "cedar",
+        paragraphs: ["He smiled, but she did not look away."],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-seren-confession-2",
+        mood: "cedar",
+        exchanges: [
+          {
+            speaker: "Seren",
+            line: "And then I realised that I wasn't writing because I had news. I was writing because I wanted you to be the person who knew it.",
+          },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-wind-cedar",
+        mood: "cedar",
+        paragraphs: [
+          "Kael said nothing.",
+          "Seren looked down at the path.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-seren-confession-3",
+        mood: "cedar",
+        exchanges: [
+          { speaker: "Seren", line: "I don't know when that happened." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-kael-remembers-box",
+        mood: "cedar",
+        paragraphs: [
+          "The wind moved through the cedar branches above them.",
+          "Kael remembered the letters folded inside his wooden box. The small lanterns drawn in their corners. The map she had given him. The afternoons he had begun waiting for without admitting it.",
+          "He had spent months pretending that these were ordinary things.",
+          "They no longer felt ordinary.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-kael-confession",
+        mood: "cedar",
+        exchanges: [
+          {
+            speaker: "Kael",
+            line: "When your letters stopped arriving for a while, I kept checking the post.",
+          },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-seren-looked-up",
+        mood: "cedar",
+        paragraphs: ["Seren looked up."],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-kael-confession-2",
+        mood: "cedar",
+        exchanges: [
+          {
+            speaker: "Kael",
+            line: "I told myself it was because I was expecting a message about the delegation.",
+          },
+          { speaker: "Seren", line: "Were you?" },
+          { speaker: "Kael", line: "No." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-uncertain-smile",
+        mood: "cedar",
+        paragraphs: ["Her smile was small, almost uncertain."],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-kael-confession-3",
+        mood: "cedar",
+        exchanges: [
+          {
+            speaker: "Kael",
+            line: "And when I saw you at the eastern gate, I forgot what I had planned to say.",
+          },
+          { speaker: "Seren", line: "You said I took my time." },
+          { speaker: "Kael", line: "I had planned something better." },
+          { speaker: "Seren", line: "I'm glad you didn't say it." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-he-laughed-softly",
+        mood: "cedar",
+        paragraphs: [
+          "He laughed softly.",
+          "For a moment, neither of them tried to make the conversation easier.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-kael-truth",
+        mood: "cedar",
+        exchanges: [
+          {
+            speaker: "Kael",
+            line: "I don't know what this is. I don't know what to call it. But when something happens, you're the person I want to tell. And when you're not here, I notice the space you've left.",
+          },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-seren-listened",
+        mood: "cedar",
+        paragraphs: ["Seren listened without interrupting."],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-kael-truth-2",
+        mood: "cedar",
+        exchanges: [
+          {
+            speaker: "Kael",
+            line: "I think that I have been trying not to understand it.",
+          },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-bell-rings",
+        mood: "cedar",
+        paragraphs: ["She stepped a little closer."],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-seren-too",
+        mood: "cedar",
+        exchanges: [{ speaker: "Seren", line: "I think I have too." }],
+      },
+      {
+        type: "prose",
+        id: "ch8-no-declaration",
+        mood: "cedar",
+        paragraphs: [
+          "There was no sudden embrace. No declaration made beneath a perfect sky. The world did not stop moving for them.",
+          "Somewhere behind the training grounds, a bell rang.",
+          "Seren looked towards it, then back at him.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-bell-dialogue",
+        mood: "cedar",
+        exchanges: [
+          { speaker: "Seren", line: "We should return." },
+          { speaker: "Kael", line: "In a moment." },
+        ],
+      },
+      {
+        type: "scene-transition",
+        id: "ch8-transition-hand",
+        title: "Beneath the Cedar",
+        mood: "cedar",
+        asset: ILLUSTRATIONS.ch8UnderTheCedar,
+      },
+      {
+        type: "prose",
+        id: "ch8-hands-joined",
+        mood: "cedar",
+        paragraphs: [
+          "She nodded.",
+          "They stood together beneath the cedar, close enough that their shoulders almost touched.",
+          "Then Seren reached for his hand.",
+          "Not dramatically. Not as though she were asking permission to change their lives.",
+          "Simply because she wanted to.",
+          "Kael looked down at their hands, then at her.",
+          "He did not pull away.",
+          "For the first time, neither of them tried to turn the moment into a joke.",
+          "The walk back was quieter than the walk out. But it was not an uncomfortable silence. Something had been spoken, and neither needed to take it back.",
+          "At the pavilion, Seren collected her cloak.",
+        ],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-farewell-dialogue",
+        mood: "cedar",
+        exchanges: [
+          { speaker: "Seren", line: "Tomorrow?" },
+          { speaker: "Kael", line: "Tomorrow." },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-paused-at-steps",
+        mood: "cedar",
+        paragraphs: ["She paused at the steps."],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-farewell-dialogue-2",
+        mood: "cedar",
+        exchanges: [
+          { speaker: "Seren", line: "And Kael?" },
+          { speaker: "Kael", line: "Yes?" },
+          {
+            speaker: "Seren",
+            line: "Don't spend the whole evening pretending this conversation never happened.",
+          },
+        ],
+      },
+      {
+        type: "prose",
+        id: "ch8-he-smiled-farewell",
+        mood: "cedar",
+        paragraphs: ["He smiled."],
+      },
+      {
+        type: "dialogue",
+        id: "ch8-farewell-dialogue-3",
+        mood: "cedar",
+        exchanges: [{ speaker: "Kael", line: "I wouldn't dare." }],
+      },
+      {
+        type: "prose",
+        id: "ch8-closing-paragraphs",
+        mood: "cedar",
+        paragraphs: [
+          "She gave him a look that suggested she knew better, then disappeared along the path.",
+          "Kael remained beneath the cedar.",
+          "He had once believed that a warrior's greatest strength was the ability to leave everything behind when duty called.",
+        ],
+      },
+    ],
+    closingReflection: [
+      "Now he was beginning to understand that there were things he did not want to leave behind.",
+    ],
+    closingLine: "And for once, he did not try to convince himself otherwise.",
     isFinalInAct: true,
   },
 ];
