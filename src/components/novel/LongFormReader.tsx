@@ -1,6 +1,8 @@
 import { GentleReveal } from "@/components/motion/primitives";
 import { CinematicImage } from "@/components/novel/CinematicImage";
+import { CinematicScene } from "@/components/novel/CinematicScene";
 import type { LineRhythm, TextScale } from "@/components/novel/ReaderPreferences";
+import { SceneTransition } from "@/components/novel/SceneTransition";
 import type { StorySection } from "@/content/types";
 
 interface LongFormReaderProps {
@@ -11,8 +13,8 @@ interface LongFormReaderProps {
 
 /**
  * Long-form literary reading engine.
- * Renders prose blocks, spoken dialogue, scene breaks, epigraphs,
- * archival parchment fragments, and column/cinematic illustrations.
+ * Renders prose blocks, spoken dialogue, scene transitions, scene breaks,
+ * epigraphs, archival parchment fragments, and column/cinematic illustrations.
  */
 export function LongFormReader({
   sections,
@@ -25,55 +27,68 @@ export function LongFormReader({
         switch (section.type) {
           case "prose":
             return (
-              <div
-                key={section.id}
-                data-text-scale={textScale}
-                data-line-rhythm={lineRhythm}
-                className="prose-literary mx-auto w-full max-w-[var(--reading-measure)] space-y-6 px-5 sm:px-6"
-              >
-                {section.paragraphs.map((paragraph, index) => (
-                  <p
-                    key={`${section.id}-p-${index}`}
-                    className={
-                      section.dropCap && index === 0 ? "prose-drop-cap" : ""
-                    }
-                  >
-                    {paragraph}
-                  </p>
-                ))}
-              </div>
+              <CinematicScene key={section.id} mood={section.mood}>
+                <div
+                  data-text-scale={textScale}
+                  data-line-rhythm={lineRhythm}
+                  className="prose-literary mx-auto w-full max-w-[var(--reading-measure)] space-y-6 px-5 py-1 sm:px-6"
+                >
+                  {section.paragraphs.map((paragraph, index) => (
+                    <p
+                      key={`${section.id}-p-${index}`}
+                      className={
+                        section.dropCap && index === 0 ? "prose-drop-cap" : ""
+                      }
+                    >
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+              </CinematicScene>
             );
 
           case "dialogue":
             return (
-              <div
-                key={section.id}
-                data-text-scale={textScale}
-                data-line-rhythm={lineRhythm}
-                className="prose-literary mx-auto my-8 w-full max-w-[var(--reading-measure)] px-5 sm:px-6"
-              >
-                <div className="space-y-4 border-l border-antique-gold/30 pl-4 sm:pl-6">
-                  {section.exchanges.map((exchange, index) => (
-                    <div key={`${section.id}-d-${index}`} className="space-y-1">
-                      {(exchange.speaker || exchange.direction) && (
-                        <div className="flex flex-wrap items-baseline gap-x-2.5">
-                          {exchange.speaker && (
-                            <span className="font-ui text-[11px] font-semibold uppercase tracking-[0.18em] text-antique-gold">
-                              {exchange.speaker}
-                            </span>
-                          )}
-                          {exchange.direction && (
-                            <span className="font-prose text-sm italic text-rose/90">
-                              ({exchange.direction})
-                            </span>
-                          )}
-                        </div>
-                      )}
-                      <p className="text-ivory">“{exchange.line}”</p>
-                    </div>
-                  ))}
+              <CinematicScene key={section.id} mood={section.mood}>
+                <div
+                  data-text-scale={textScale}
+                  data-line-rhythm={lineRhythm}
+                  className="prose-literary mx-auto my-4 w-full max-w-[var(--reading-measure)] px-5 sm:px-6"
+                >
+                  <div className="space-y-4 border-l border-antique-gold/30 pl-4 sm:pl-6">
+                    {section.exchanges.map((exchange, index) => (
+                      <div key={`${section.id}-d-${index}`} className="space-y-1">
+                        {(exchange.speaker || exchange.direction) && (
+                          <div className="flex flex-wrap items-baseline gap-x-2.5">
+                            {exchange.speaker && (
+                              <span className="font-ui text-[11px] font-semibold uppercase tracking-[0.18em] text-antique-gold">
+                                {exchange.speaker}
+                              </span>
+                            )}
+                            {exchange.direction && (
+                              <span className="font-prose text-sm italic text-rose/90">
+                                ({exchange.direction})
+                              </span>
+                            )}
+                          </div>
+                        )}
+                        <p className="text-ivory">“{exchange.line}”</p>
+                      </div>
+                    ))}
+                  </div>
                 </div>
-              </div>
+              </CinematicScene>
+            );
+
+          case "scene-transition":
+            return (
+              <SceneTransition
+                key={section.id}
+                title={section.title}
+                subtitle={section.subtitle}
+                mood={section.mood}
+                asset={section.asset}
+              />
             );
 
           case "scene-break":
@@ -122,10 +137,10 @@ export function LongFormReader({
               <GentleReveal key={section.id}>
                 <aside
                   aria-label={section.heading}
-                  className="mx-auto my-10 w-full max-w-[var(--reading-measure)] px-4 sm:my-12 sm:px-6"
+                  className="mx-auto my-7 w-full max-w-[var(--reading-measure)] px-4 sm:my-9 sm:px-6"
                 >
-                  <div className="parchment-folio relative rounded-sm px-5 py-6 sm:px-8 sm:py-8">
-                    <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-crimson/20 pb-3">
+                  <div className="parchment-folio relative rounded-sm px-5 py-5 sm:px-7 sm:py-6">
+                    <div className="mb-3.5 flex flex-wrap items-center justify-between gap-2 border-b border-crimson/20 pb-2.5">
                       <span className="font-ui text-[11px] font-semibold uppercase tracking-[0.18em] text-crimson">
                         {section.heading}
                       </span>
@@ -141,10 +156,20 @@ export function LongFormReader({
                         </span>
                       )}
                     </div>
-                    <div className="space-y-4 font-prose text-[1.0625rem] leading-[1.78] text-parchment-ink sm:text-[1.125rem]">
+                    <div className="space-y-3 font-prose text-[1.03125rem] leading-[1.72] text-parchment-ink sm:text-[1.09375rem]">
                       {section.lines.map((line, index) => (
                         <p key={`${section.id}-l-${index}`}>{line}</p>
                       ))}
+                      {section.signature && (
+                        <p className="pt-1 font-display text-lg font-medium italic text-crimson">
+                          {section.signature}
+                        </p>
+                      )}
+                      {section.postscript && (
+                        <p className="border-t border-crimson/15 pt-2.5 text-[0.97rem] italic text-parchment-muted">
+                          {section.postscript}
+                        </p>
+                      )}
                     </div>
                   </div>
                 </aside>

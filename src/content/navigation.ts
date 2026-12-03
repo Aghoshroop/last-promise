@@ -9,7 +9,7 @@ import type { ActMeta, ChapterData, ChapterPointer } from "./types";
 export const LEGACY_CHAPTER_ALIASES: Record<string, string> = {
   "act-i/chapter-i-the-silent-watch": "/read/act-i/chapter-1",
   "act-i/chapter-ii-ink-on-unfolded-silk": "/read/act-i/chapter-2",
-  "act-ii/chapter-iii-provisional-folio": "/read/act-ii/chapter-3",
+  "act-ii/chapter-iii-provisional-folio": "/read/act-ii/chapter-6",
 };
 
 export function getActBySlug(actSlug: string): ActMeta | undefined {

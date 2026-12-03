@@ -5,6 +5,8 @@ import {
   Plus_Jakarta_Sans,
 } from "next/font/google";
 import { MotionProvider } from "@/components/motion/MotionProvider";
+import { AtmosphericAudioProvider } from "@/components/novel/AtmosphericAudioContext";
+import { AtmosphericAudioPlayer } from "@/components/novel/AtmosphericAudioPlayer";
 import { ReaderPreferencesProvider } from "@/components/novel/ReaderPreferences";
 import "./globals.css";
 
@@ -65,7 +67,12 @@ export default function RootLayout({
           Skip to main content
         </a>
         <MotionProvider>
-          <ReaderPreferencesProvider>{children}</ReaderPreferencesProvider>
+          <ReaderPreferencesProvider>
+            <AtmosphericAudioProvider>
+              {children}
+              <AtmosphericAudioPlayer />
+            </AtmosphericAudioProvider>
+          </ReaderPreferencesProvider>
         </MotionProvider>
       </body>
     </html>

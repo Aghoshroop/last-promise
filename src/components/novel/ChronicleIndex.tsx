@@ -39,6 +39,10 @@ export function ChronicleIndex() {
       <div className="space-y-4">
         {ACTS.map((act) => {
           const isApproved = act.manuscriptStatus === "approved";
+          const isDraft = act.manuscriptStatus === "draft";
+          const draftedCount = act.chapters.filter(
+            (c) => c.manuscriptStatus !== "awaiting-manuscript"
+          ).length;
 
           return (
             <GentleReveal key={act.id}>
@@ -56,13 +60,18 @@ export function ChronicleIndex() {
                         {act.japaneseMotif}
                       </span>
                       <span
-                        className={`rounded-sm px-2 py-0.5 font-ui text-[10px] uppercase tracking-[0.14em] ${
-                          isApproved
-                            ? "border border-antique-gold/45 bg-crimson/20 text-ivory"
+                        className={`rounded-sm px-2 py-0.5 font-ui text-[10px] uppercase tracking-[0.14em] ${isApproved
+                          ? "border border-antique-gold/45 bg-crimson/20 text-ivory"
+                          : isDraft
+                            ? "border border-antique-gold/35 bg-ink text-parchment"
                             : "border border-ivory/15 bg-ink/50 text-muted-text"
-                        }`}
+                          }`}
                       >
-                        {isApproved ? "Approved" : "Awaiting Manuscript"}
+                        {isApproved
+                          ? "Approved"
+                          : isDraft
+                            ? `Draft · ${draftedCount} ${draftedCount === 1 ? "Chapter" : "Chapters"}`
+                            : "Awaiting Manuscript"}
                       </span>
                     </div>
 

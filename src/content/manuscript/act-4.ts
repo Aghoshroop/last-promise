@@ -2,25 +2,25 @@ import type { ActMeta, ChapterData } from "@/content/types";
 
 export const ACT_4_CHAPTERS: ChapterData[] = [
   {
-    slug: "chapter-7",
+    slug: "chapter-10",
     actSlug: "act-iv",
-    number: 7,
-    romanNumeral: "VII",
-    title: "Chapter VII — Awaiting Manuscript",
+    number: 10,
+    romanNumeral: "X",
+    title: "Chapter X — Awaiting Manuscript",
     subtitle: "Act IV · Opening Chapter Slot",
     manuscriptStatus: "awaiting-manuscript",
     introduction:
       "Reserved opening chapter within Act IV (The Wound Beneath the Armour). Awaiting approved manuscript.",
     sections: [],
-    closingLine: "End of Chapter VII Slot — Awaiting Approved Manuscript.",
+    closingLine: "End of Chapter X Slot — Awaiting Approved Manuscript.",
     isFinalInAct: false,
   },
   {
-    slug: "chapter-8",
+    slug: "chapter-11",
     actSlug: "act-iv",
-    number: 8,
-    romanNumeral: "VIII",
-    title: "Chapter VIII — Awaiting Manuscript",
+    number: 11,
+    romanNumeral: "XI",
+    title: "Chapter XI — Awaiting Manuscript",
     subtitle: "Act IV · Subsequent Chapter Slot",
     manuscriptStatus: "awaiting-manuscript",
     introduction:

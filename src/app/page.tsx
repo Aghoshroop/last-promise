@@ -17,7 +17,7 @@ export default function HomePage() {
       {/* Literary Book Cover */}
       <BookCover
         book={BOOK_META}
-        startHref={`/acts/${firstChapterPointer.actSlug}`}
+        startHref={`/read/${firstChapterPointer.actSlug}/${firstChapterPointer.chapterSlug}`}
       />
 
       {/* Five-Act Manuscript Index */}

@@ -15,6 +15,7 @@ export function ActIntroduction({
 }: ActIntroductionProps) {
   const HeadingTag = asHeadingLevel;
   const isApproved = act.manuscriptStatus === "approved";
+  const isDraft = act.manuscriptStatus === "draft";
 
   return (
     <GentleReveal>
@@ -42,10 +43,16 @@ export function ActIntroduction({
             className={`rounded-sm px-2.5 py-0.5 font-ui text-[10px] uppercase tracking-[0.16em] ${
               isApproved
                 ? "border border-antique-gold/50 bg-crimson/20 text-ivory"
-                : "border border-ivory/15 bg-ink-soft text-muted-text"
+                : isDraft
+                  ? "border border-antique-gold/35 bg-ink-soft text-parchment"
+                  : "border border-ivory/15 bg-ink-soft text-muted-text"
             }`}
           >
-            {isApproved ? "Approved Act" : "Awaiting Approved Manuscript"}
+            {isApproved
+              ? "Approved Act"
+              : isDraft
+                ? "First Draft · Draft Status"
+                : "Awaiting Approved Manuscript"}
           </span>
         </div>
 

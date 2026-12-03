@@ -1,31 +1,32 @@
 import type { CharacterProfile, CharacterRelationship } from "./types";
 
 /**
- * Internal character registry.
- * Only approved facts from project direction are recorded; all further
- * biography, traits, and scene details remain awaiting author approval.
+ * Internal character registry grounded in canonical Act I manuscript.
  */
 export const CHARACTER_PROFILES: CharacterProfile[] = [
   {
     id: "kael",
     name: "Kael",
-    role: "Central Warrior",
+    role: "Central Warrior · House of Veyr (Northern Province of Elarion)",
     approvedSummary:
-      "One of the two central warriors. Carries independent ambitions, agency, flaws, and perspective.",
-    ambitions: "Awaiting author approval.",
-    agencyAndPerspective: "Awaiting author approval.",
-    flaws: "Awaiting author approval.",
+      "Raised in the mountain House of Veyr. Persistent through early training defeats; skilled at the War of Seven Lanterns; initially rejects love and attachment in devotion to the sword.",
+    ambitions: "Become a warrior worthy of carrying the crest of the House of Veyr.",
+    agencyAndPerspective:
+      "Quiet, disciplined, stubborn against failure, guarded in conversation yet deeply affected by Seren's departure and first letters.",
+    flaws: "Emotionally guarded, dismissive of attachment, slow to admit what matters to him.",
     status: "approved-anchor",
   },
   {
     id: "seren",
     name: "Seren",
-    role: "Central Warrior",
+    role: "Central Warrior · House of Ashara (Southern Province)",
     approvedSummary:
-      "One of the two central warriors. Carries independent ambitions, agency, flaws, and perspective.",
-    ambitions: "Awaiting author approval.",
-    agencyAndPerspective: "Awaiting author approval.",
-    flaws: "Awaiting author approval.",
+      "Daughter of the House of Ashara, a southern family known for excellent archers and stubborn daughters. Travels north for the War of Seven Lanterns, challenges Kael across the board, and initiates written correspondence.",
+    ambitions:
+      "Decide for herself what respectable means; test herself against worthy opponents without bowing to authority.",
+    agencyAndPerspective:
+      "Direct, sharp-witted, unapologetic, observant, unafraid of laughter or changing her strategy mid-match.",
+    flaws: "Hates being underestimated; argues unnecessarily; refuses to follow instructions unchallenged.",
     status: "approved-anchor",
   },
 ];
@@ -39,36 +40,37 @@ export const CHARACTER_RELATIONSHIPS: CharacterRelationship[] = [
         actSlug: "act-i",
         actTitle: "The Boy Who Belonged to War",
         approvedDirection:
-          "First encounter and beginning of an unexpected connection.",
-        continuityNotes: "Awaiting approved Act I chapters.",
+          "First encounter over the War of Seven Lanterns in the cedar pavilion, repeated afternoon matches, Seren's hand-drawn strategy map with margin note, Kael sharing his coded post mark upon her winter departure, and their first letters ending with 'Return safely.'",
+        continuityNotes: "Canonical Act I first draft integrated across Chapters I–V.",
       },
       {
         actSlug: "act-ii",
-        actTitle: "The Kingdom We Built in Secret",
+        actTitle: "The Little Kingdom They Built",
         approvedDirection:
           "Friendship, letters, secret meetings, growing affection, and the private world they create.",
-        continuityNotes: "Awaiting approved Act II chapters.",
+        continuityNotes:
+          "Chapter VI (draft): Winter letters between Elarion and House Ashara using seven lanterns (challenge), cedar leaf (thought of the other), and crossed-out sentences. Kael's wooden box holds Seren's map, letters, a cedar leaf, and seven lantern drawings. Seren confides her clash with her father's court-strategist plans; Kael shares his doubts with his unnamed childhood companion and affirms her right to be understood. Seren prepares to travel north with the next delegation to Elarion.",
       },
       {
         actSlug: "act-iii",
         actTitle: "When the Gods Turned Against Us",
         approvedDirection:
           "Conflict, mistakes, misunderstandings, betrayal, separation, and the events that change everything.",
-        continuityNotes: "Awaiting approved Act III chapters.",
+        continuityNotes: "Awaiting Act III manuscript.",
       },
       {
         actSlug: "act-iv",
         actTitle: "The Wound Beneath the Armour",
         approvedDirection:
           "The aftermath, attempts to rebuild trust, emotional wounds, and a rare five-day journey to a distant coastal kingdom.",
-        continuityNotes: "Awaiting approved Act IV chapters.",
+        continuityNotes: "Awaiting Act IV manuscript.",
       },
       {
         actSlug: "act-v",
         actTitle: "The Last Promise",
         approvedDirection:
           "Memories, distance, consequences, and the final emotional resolution.",
-        continuityNotes: "Awaiting approved Act V chapters.",
+        continuityNotes: "Awaiting Act V manuscript.",
       },
     ],
     status: "approved-anchor",

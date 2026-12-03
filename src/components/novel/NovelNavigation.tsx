@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { CINEMA_EASE, MOTION_DURATION } from "@/components/motion/primitives";
 import { useReadingProgress } from "@/components/motion/useReadingProgress";
+import { useAtmosphericAudio } from "@/components/novel/AtmosphericAudioContext";
 import { useReaderPreferences } from "@/components/novel/ReaderPreferences";
 import { ACTS, BOOK_META } from "@/content/book";
 import type { ChapterPointer } from "@/content/types";
@@ -37,8 +38,15 @@ export function NovelNavigation({
   const progress = useReadingProgress("main-reading-content");
   const { textScale, setTextScale, lineRhythm, setLineRhythm, lastVisited } =
     useReaderPreferences();
+  const {
+    playbackStatus,
+    muted,
+    panelOpen: audioPanelOpen,
+    setPanelOpen: setAudioPanelOpen,
+  } = useAtmosphericAudio();
 
   const progressPercent = Math.round(progress * 100);
+  const isAudioPlaying = playbackStatus === "playing" && !muted;
 
   useEffect(() => {
     if (!drawerOpen) return;
@@ -85,6 +93,51 @@ export function NovelNavigation({
                 {contextLabel}
               </span>
             )}
+            <button
+              type="button"
+              onClick={() => setAudioPanelOpen(!audioPanelOpen)}
+              aria-expanded={audioPanelOpen}
+              aria-controls="atmospheric-audio-panel"
+              aria-label={
+                isAudioPlaying
+                  ? "Sound playing — open audio controls"
+                  : "Sound off — open audio controls"
+              }
+              className={`inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-sm border px-2.5 py-2 transition-colors md:hidden ${
+                isAudioPlaying
+                  ? "border-antique-gold/60 bg-crimson/25 text-antique-gold"
+                  : "border-ivory/15 bg-ink-soft/80 text-muted-text hover:text-ivory"
+              }`}
+            >
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 20 20"
+                fill="none"
+                className="h-4 w-4"
+              >
+                <path
+                  d="M3.5 8.5V11.5H6.5L10.5 14.5V5.5L6.5 8.5H3.5Z"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinejoin="round"
+                />
+                {isAudioPlaying ? (
+                  <path
+                    d="M13.5 7.5C14.3 8.2 14.75 9.05 14.75 10C14.75 10.95 14.3 11.8 13.5 12.5"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                  />
+                ) : (
+                  <path
+                    d="M13.5 8.25L16.5 11.75M16.5 8.25L13.5 11.75"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                  />
+                )}
+              </svg>
+            </button>
             <button
               type="button"
               onClick={() => setDrawerOpen(true)}
@@ -367,9 +420,9 @@ export function NovelNavigation({
                                         {chapter.romanNumeral}. {chapter.title}
                                       </span>
                                       <span className="font-ui text-[10px] uppercase tracking-wider text-antique-gold">
-                                        {chapter.manuscriptStatus === "approved"
-                                          ? `${chapter.readingMinutes ?? 4}m`
-                                          : "Slot"}
+                                        {chapter.manuscriptStatus === "awaiting-manuscript"
+                                          ? "Slot"
+                                          : `${chapter.readingMinutes ?? 4}m`}
                                       </span>
                                     </Link>
                                   </li>

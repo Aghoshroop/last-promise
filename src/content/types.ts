@@ -1,6 +1,15 @@
 export type AspectRatioPreset = "16/9" | "4/3" | "3/4" | "21/9";
 
-export type ManuscriptStatus = "awaiting-manuscript" | "approved";
+export type ManuscriptStatus = "awaiting-manuscript" | "draft" | "approved";
+
+export type SceneMood =
+  | "northern"
+  | "training"
+  | "southern"
+  | "pavilion"
+  | "margin"
+  | "cedar"
+  | "horizon";
 
 export interface IllustrationAsset {
   id: string;
@@ -15,6 +24,17 @@ export interface IllustrationAsset {
   focalPoint?: string;
 }
 
+export interface AudioTrackMeta {
+  id: string;
+  title: string;
+  subtitle: string;
+  moodDescription: string;
+  src: string;
+  durationLabel: string;
+  sourceAttribution: string;
+  license: string;
+}
+
 export interface DialogueExchange {
   speaker?: string;
   direction?: string;
@@ -23,41 +43,53 @@ export interface DialogueExchange {
 
 export type StorySection =
   | {
-      type: "prose";
-      id: string;
-      paragraphs: string[];
-      dropCap?: boolean;
-    }
+    type: "prose";
+    id: string;
+    paragraphs: string[];
+    dropCap?: boolean;
+    mood?: SceneMood;
+  }
   | {
-      type: "dialogue";
-      id: string;
-      exchanges: DialogueExchange[];
-    }
+    type: "dialogue";
+    id: string;
+    exchanges: DialogueExchange[];
+    mood?: SceneMood;
+  }
   | {
-      type: "scene-break";
-      id: string;
-      motif?: "petal" | "seal" | "rule";
-      label?: string;
-    }
+    type: "scene-break";
+    id: string;
+    motif?: "petal" | "seal" | "rule";
+    label?: string;
+  }
   | {
-      type: "epigraph";
-      id: string;
-      quote: string;
-      attribution?: string;
-    }
+    type: "scene-transition";
+    id: string;
+    title?: string;
+    subtitle?: string;
+    mood?: SceneMood;
+    asset?: IllustrationAsset;
+  }
   | {
-      type: "illustration";
-      id: string;
-      asset: IllustrationAsset;
-      bleed?: "column" | "cinematic";
-    }
+    type: "epigraph";
+    id: string;
+    quote: string;
+    attribution?: string;
+  }
   | {
-      type: "parchment-note";
-      id: string;
-      heading: string;
-      lines: string[];
-      sealLabel?: string;
-    };
+    type: "illustration";
+    id: string;
+    asset: IllustrationAsset;
+    bleed?: "column" | "cinematic";
+  }
+  | {
+    type: "parchment-note";
+    id: string;
+    heading: string;
+    lines: string[];
+    signature?: string;
+    postscript?: string;
+    sealLabel?: string;
+  };
 
 export interface ChapterSummary {
   slug: string;
@@ -74,13 +106,17 @@ export interface ChapterData extends ChapterSummary {
   /** Brief editorial framing or setting note shown under the chapter title */
   introduction?: string;
   locationAndTime?: string;
+  mood?: SceneMood;
+  audioTrackId?: string;
   epigraph?: {
     quote: string;
     attribution?: string;
   };
   openingIllustration?: IllustrationAsset;
   sections: StorySection[];
+  closingReflection?: string[];
   closingLine?: string;
+  closingIllustration?: IllustrationAsset;
   isFinalInAct?: boolean;
 }
 
@@ -95,7 +131,10 @@ export interface ActMeta {
   direction: string;
   epigraph?: string;
   epigraphAttribution?: string;
+  closingHeading?: string;
   closingReflection: string;
+  closingSummaryNote?: string;
+  closingIllustration?: IllustrationAsset;
   manuscriptStatus: ManuscriptStatus;
   chapters: ChapterSummary[];
 }

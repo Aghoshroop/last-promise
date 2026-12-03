@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 import { SlowImageFrame } from "@/components/motion/primitives";
+import { IllustrationCaption } from "@/components/novel/IllustrationCaption";
 import type { AspectRatioPreset, IllustrationAsset } from "@/content/types";
 
 interface CinematicImageProps {
@@ -33,8 +34,8 @@ export function CinematicImage({
 
   const isCinematic = bleed === "cinematic";
   const figureContainerClass = isCinematic
-    ? "my-10 sm:my-12 w-full max-w-4xl mx-auto"
-    : "my-8 sm:my-10 w-full max-w-[var(--reading-measure)] mx-auto";
+    ? "my-8 sm:my-12 w-full max-w-4xl mx-auto"
+    : "my-7 sm:my-10 w-full max-w-[var(--reading-measure)] mx-auto";
 
   const sizes = isCinematic
     ? "(max-width: 640px) 100vw, (max-width: 1024px) 92vw, 896px"
@@ -85,16 +86,10 @@ export function CinematicImage({
         </div>
       </SlowImageFrame>
 
-      {(asset.caption || asset.plateNumber) && (
-        <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 px-4 sm:px-1 font-ui text-xs leading-relaxed text-muted-text">
-          {asset.plateNumber && (
-            <span className="uppercase tracking-[0.18em] text-antique-gold">
-              {asset.plateNumber}
-            </span>
-          )}
-          {asset.caption && <span className="italic">{asset.caption}</span>}
-        </figcaption>
-      )}
+      <IllustrationCaption
+        plateNumber={asset.plateNumber}
+        caption={asset.caption}
+      />
     </figure>
   );
 }

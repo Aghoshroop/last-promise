@@ -5,13 +5,13 @@ import type { ActMeta, BookMeta } from "./types";
 export const BOOK_META: BookMeta = {
   title: "The Last Promise of Two Warriors",
   subtitle: "A Historical Romantic Tragedy in Five Acts",
-  editionLabel: "Phase 02 — Five-Act Manuscript Architecture",
+  editionLabel: "Book I · Act I First Draft",
   sealMark: "契",
   coverNote:
-    "The five-act manuscript framework and reading architecture are established below. Individual chapters will be published as each passage is written and approved.",
+    "Before the kingdoms fell, before the promises were broken, before two warriors learned that the heart could bleed without a single wound... Act I is now open to read in five chapters.",
   coverIllustration: ILLUSTRATIONS.coverMoonlitRidge,
   chronicleNote:
-    "Each of the five acts below follows its approved dramatic direction and contains structured chapter slots awaiting approved manuscript text.",
+    "Act I (Chapters I–V) presents the canonical first-draft manuscript with original illustrations and optional instrumental scoring. Acts II–V remain reserved for future chapters.",
 };
 
 export const ACTS: ActMeta[] = MANUSCRIPT_ACTS;

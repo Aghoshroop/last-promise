@@ -94,7 +94,7 @@ export function BookCover({
                 >
                   {lastVisited
                     ? `Resume Act ${lastVisited.actRomanNumeral} · Ch ${lastVisited.chapterRomanNumeral}`
-                    : "Enter Act I"}
+                    : "Begin Act I · Chapter I"}
                 </Link>
                 <a
                   href={indexAnchorHref}

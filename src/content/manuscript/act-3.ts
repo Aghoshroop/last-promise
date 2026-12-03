@@ -2,25 +2,25 @@ import type { ActMeta, ChapterData } from "@/content/types";
 
 export const ACT_3_CHAPTERS: ChapterData[] = [
   {
-    slug: "chapter-5",
+    slug: "chapter-8",
     actSlug: "act-iii",
-    number: 5,
-    romanNumeral: "V",
-    title: "Chapter V — Awaiting Manuscript",
+    number: 8,
+    romanNumeral: "VIII",
+    title: "Chapter VIII — Awaiting Manuscript",
     subtitle: "Act III · Opening Chapter Slot",
     manuscriptStatus: "awaiting-manuscript",
     introduction:
       "Reserved opening chapter within Act III (When the Gods Turned Against Us). Awaiting approved manuscript.",
     sections: [],
-    closingLine: "End of Chapter V Slot — Awaiting Approved Manuscript.",
+    closingLine: "End of Chapter VIII Slot — Awaiting Approved Manuscript.",
     isFinalInAct: false,
   },
   {
-    slug: "chapter-6",
+    slug: "chapter-9",
     actSlug: "act-iii",
-    number: 6,
-    romanNumeral: "VI",
-    title: "Chapter VI — Awaiting Manuscript",
+    number: 9,
+    romanNumeral: "IX",
+    title: "Chapter IX — Awaiting Manuscript",
     subtitle: "Act III · Subsequent Chapter Slot",
     manuscriptStatus: "awaiting-manuscript",
     introduction:

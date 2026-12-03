@@ -130,12 +130,12 @@ export function ReadingShell({
       </div>
 
       {/* Colophon Footer */}
-      <footer className="border-t border-ivory/10 bg-ink-deep/65 px-5 pt-8 pb-24 text-center md:pb-10">
+      <footer className="border-t border-ivory/10 bg-ink-deep/65 px-5 pt-8 pb-36 text-center md:pb-14">
         <p className="font-display text-base italic text-parchment/85">
           The Last Promise of Two Warriors
         </p>
         <p className="mt-1.5 font-ui text-[11px] uppercase tracking-[0.2em] text-muted-text">
-          Five-Act Manuscript Architecture · Awaiting Approved Chapters
+          Book I · Act I First Draft · Five-Act Chronicle
         </p>
       </footer>
     </div>

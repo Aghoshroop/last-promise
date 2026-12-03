@@ -22,10 +22,10 @@ export const HISTORICAL_TIMELINE: TimelineEra[] = [
     id: "era-act-2",
     actSlug: "act-ii",
     actRomanNumeral: "II",
-    eraLabel: "The Secret Kingdom",
+    eraLabel: "The Little Kingdom They Built",
     approvedScope:
       "Friendship, letters, secret meetings, growing affection, and the private world they create.",
-    timeframeSpan: "Awaiting approved chronology.",
+    timeframeSpan: "Winter correspondence & Seren's impending return north (Ch VI draft).",
     status: "approved-anchor",
   },
   {
